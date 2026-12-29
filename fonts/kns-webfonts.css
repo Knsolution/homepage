@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "3DS V2";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://knsolution.github.io/homepage/fonts/3DSV2-Light.ttf") format("truetype");
+  unicode-range: U+0020-007E,U+00A0-024F;
+}
+@font-face {
+  font-family: "3DS V2";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://knsolution.github.io/homepage/fonts/3DSV2-Regular.ttf") format("truetype");
+  unicode-range: U+0020-007E,U+00A0-024F;
+}
+@font-face {
+  font-family: "3DS V2";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://knsolution.github.io/homepage/fonts/3DSV2-SemiBold.ttf") format("truetype");
+  unicode-range: U+0020-007E,U+00A0-024F;
+}
+@font-face {
+  font-family: "3DS V2";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://knsolution.github.io/homepage/fonts/3DSV2-Bold.ttf") format("truetype");
+  unicode-range: U+0020-007E,U+00A0-024F;
+}
+
+@font-face{
+ font-family:"KNS Pretendard";font-style:normal;font-display:swap;font-weight:100 900;
+ src:url("https://knsolution.github.io/homepage/fonts/PretendardVariable.woff2") format("woff2");
+ unicode-range:U+1100-11FF,U+2000-206F,U+3000-318F,U+3400-9FFF,U+A960-A97F,U+AC00-D7FF,U+F900-FAFF,U+FF00-FFEF;
+}
